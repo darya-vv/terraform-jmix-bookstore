@@ -1,0 +1,23 @@
+# Каталог провайдеров и модулей
+.terraform/
+
+# Состояние Terraform (хранится только локально)
+*.tfstate
+*.tfstate.*
+
+# Файлы с секретами и локальными переменными
+*.tfvars
+*.tfvars.json
+.env
+*.pem
+key.json
+
+# Прочее
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
