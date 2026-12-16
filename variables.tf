@@ -22,7 +22,7 @@ variable "subnet_cidr" {
 variable "image_id" {
   description = "ID образа Container Optimized Image для загрузочного диска"
   type        = string
-  default     = "REPLACE_WITH_IMAGE_ID"
+  default     = "fd8img6ltcsjo3hb6ue6"
 }
 
 variable "ssh_user" {
